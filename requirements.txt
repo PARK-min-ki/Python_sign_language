@@ -1,0 +1,8 @@
+# app/ (Raspberry Pi 실행)
+numpy
+opencv-python
+pillow
+ai-edge-litert        # 없으면 tflite-runtime 사용 가능
+
+# data_collection/ (데이터 수집)
+mediapipe

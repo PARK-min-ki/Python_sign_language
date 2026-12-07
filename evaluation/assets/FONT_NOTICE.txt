@@ -1,0 +1,4 @@
+© 2014-2021 Adobe (http://www.adobe.com/).
+
+KSLReport: subset of Noto Sans CJK KR for this report, renamed. Font remains licensed under SIL OFL 1.1.
+Source: https://github.com/notofonts/noto-cjk
